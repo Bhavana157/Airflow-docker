@@ -1,0 +1,21 @@
+{"timestamp":"2026-02-18T15:32:02.332640Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-18T15:32:02.335269Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/sales_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-18T15:32:02.373102Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.374863Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.375887Z","level":"info","event":"Current task name:load","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.376696Z","level":"info","event":"Dag name:sales_etl_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.377870Z","level":"info","event":"Loading data...","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.387446Z","level":"info","event":"Final Data Preview:","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.419890Z","level":"info","event":"   Unnamed: 0  Order No  Order Date  ... Tax (USD) Total (USD)  Calculated Total","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.421098Z","level":"info","event":"0         NaN      1001  2024-01-01  ...     9.998     109.978           109.978","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.421941Z","level":"info","event":"1         NaN      1002  2024-01-01  ...     2.999      32.989            32.989","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.423179Z","level":"info","event":"2         NaN      1003  2024-01-02  ...    29.997     329.967           329.967","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.424655Z","level":"info","event":"3         NaN      1004  2024-01-02  ...     7.996      87.956            87.956","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.425751Z","level":"info","event":"4         NaN      1005  2024-01-03  ...    14.999     164.989           164.989","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.426498Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.427270Z","level":"info","event":"[5 rows x 10 columns]","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.434846Z","level":"info","event":"Final data saved successfully!","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.434732Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-18T15:32:02.470513Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.470983Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-18T15:32:02.471357Z","level":"info","event":"Task operator:<Task(PythonOperator): load>","logger":"task.stdout"}

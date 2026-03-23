@@ -1,0 +1,14 @@
+{"timestamp":"2026-02-19T08:10:51.792342Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-19T08:10:51.801702Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/sales_etl_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-19T08:10:51.858812Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.864712Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.865573Z","level":"info","event":"Current task name:transform","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.866076Z","level":"info","event":"Dag name:sales_etl_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.866846Z","level":"info","event":"Transforming data...","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.873909Z","level":"info","event":"Columns: Index(['Unnamed: 0', 'Order No', 'Order Date', 'Customer Name', 'Ship Date',","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.875433Z","level":"info","event":"       'Retail Price (USD)', 'Order Quantity', 'Tax (USD)', 'Total (USD)'],","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.875862Z","level":"info","event":"      dtype='object')","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.877703Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-19T08:10:51.898210Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.899180Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-19T08:10:51.899743Z","level":"info","event":"Task operator:<Task(PythonOperator): transform>","logger":"task.stdout"}
